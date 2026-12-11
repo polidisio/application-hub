@@ -69,7 +69,12 @@ export default function HomeView({ docSlugs }: { docSlugs: string[] }) {
         )}
       </main>
       <footer className="border-t border-line py-8 text-sm text-subtle">
-        <div className="container">© 2026 Polidisio</div>
+        <div className="container flex flex-wrap items-center gap-x-4 gap-y-2">
+          <span>© 2026 Polidisio</span>
+          <a href="https://x.com/SaraibaAspontes" target="_blank" rel="noopener noreferrer" className="hover:text-fg">
+            X: @SaraibaAspontes
+          </a>
+        </div>
       </footer>
     </>
   );
