@@ -74,6 +74,9 @@ export default function HomeView({ docSlugs }: { docSlugs: string[] }) {
           <a href="https://x.com/SaraibaAspontes" target="_blank" rel="noopener noreferrer" className="hover:text-fg">
             X: @SaraibaAspontes
           </a>
+          <a href="https://bsky.app/profile/saraiba.eu" target="_blank" rel="noopener noreferrer" className="hover:text-fg">
+            Bluesky: @saraiba.eu
+          </a>
         </div>
       </footer>
     </>
